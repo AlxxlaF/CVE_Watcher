@@ -7,11 +7,11 @@ import os
 import argparse
 
 # Configuration email
-EMAIL_SENDER = "user@example.com"
-EMAIL_PASSWORD = "uiimeytvafrjmbla"
-EMAIL_RECEIVER = "user@example.com"
-SMTP_SERVER = "smtp.gmail.com"
-SMTP_PORT = 587
+EMAIL_SENDER = ""
+EMAIL_PASSWORD = ""
+EMAIL_RECEIVER = ""
+SMTP_SERVER = ""
+SMTP_PORT = 
 
 # Retourne le nom du fichier où stocker le dernier CVE détecté pour un mot-clé donné
 def get_storage_file(keyword):
